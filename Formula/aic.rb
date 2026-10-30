@@ -1,25 +1,25 @@
 class Aic < Formula
   desc "AI-powered git commit message generator"
   homepage "https://github.com/CaicoLeung/aic"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.0/aic-aarch64-apple-darwin.tar.gz"
-      sha256 "77b1a7dfff266909e48097f3b982975590727857ecd5d25eb2d29876f9b80087"
+      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.1/aic-aarch64-apple-darwin.tar.gz"
+      sha256 "be8e50cc48c180ee553ff2603260ca6e737c660c9d36a816419c394e8e2f1e2c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.0/aic-x86_64-apple-darwin.tar.gz"
-      sha256 "65c2d63df4d891142c612fcea2a4fc41f7f9445fdd31b4f0997a677290a0798b"
+      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.1/aic-x86_64-apple-darwin.tar.gz"
+      sha256 "7654209ff61c5228a0f6691d7e7f082c9f516ec55217675a7b30661a55fcfb62"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.0/aic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "304ce80f0c4fc7361b6e333176a4a8a82ff0733c0d4306d1e6b20e951c3f37bc"
+      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.1/aic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "76724eccb1372a817d7110455d2d4af048303d5e73563ceaea948757fd7d5d25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.0/aic-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "05c17c9a5eb0946cdf04084457f1e4570b2761520a6419b21be9093a327ccd18"
+      url "https://github.com/CaicoLeung/aic/releases/download/v0.6.1/aic-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "453a5c5311ed050cb5d0b579e73ec341f6b08011bf365183a3a024ca7623f801"
     end
   end
   license "MIT"
